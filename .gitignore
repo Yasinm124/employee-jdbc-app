@@ -1,0 +1,6 @@
+ /target/
+ /.idea/
+/*.iml
+ config.properties
+ *.class
+ .DS_Store
